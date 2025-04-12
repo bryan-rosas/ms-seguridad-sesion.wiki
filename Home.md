@@ -6,6 +6,7 @@ El **Servicio de Autenticación y Métricas** es un microservicio desarrollado c
 
 ## **Arquitectura del Proyecto**
 Este proyecto sigue una arquitectura **limpia** basada en los principios de Spring:
+```
 src
 ├── main
 │   ├── java
@@ -19,7 +20,7 @@ src
 │       └── ...
 ├── test
 │   └── java                      # Pruebas unitarias
-
+```
 ### **Diagrama de Arquitectura**
 ![Captura de pantalla 2025-04-11 a la(s) 7 35 02 p  m](https://github.com/user-attachments/assets/9f8dbbb5-e7fa-4f2b-92a2-35d3cc9eb063)
 
